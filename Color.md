@@ -16,7 +16,7 @@ This method adds `value` to every color attribute.
     const color = new Color.RGB(0, 0, 0).add(32);
     console.log(`${color.first} ${color.second} ${color.third}`); // Output: 32 32 32
 
-abstract transformToCSS(): `string`
+abstract transformToCSS`(` `)`: `string`
 <br/>
 Transform the class Color to a CSS color.
 

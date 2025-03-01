@@ -9,14 +9,14 @@ The abstract class color is a class used for properties that describe a color, b
 
 ## Methods
 
-`abstract` add(value: `number`): `this`
+abstract add`(`value: `number` `)`: `this`
 <br/>
 This method adds `value` to every color attribute.
 
     const color = new Color.RGB(0, 0, 0).add(32);
     console.log(`${color.first} ${color.second} ${color.third}`); // Output: 32 32 32
 
-`abstract` transformToCSS(): `string`
+abstract transformToCSS(): `string`
 <br/>
 Transform the class Color to a CSS color.
 
@@ -31,7 +31,7 @@ The RGB subclass is a class where you can add RGB values.
 > [!NOTE]
 > Things have already been explained in the class Color won’t be explained here.
 
-constructor(r: `number`, g: `number`, b: `number`)
+constructor`(`r: `number`, g: `number`, b: `number` `)`
 <br/>
 The constructor has three different params which are nessecary for the rgb color:
 
@@ -48,7 +48,7 @@ The same class like RGB except of the alpha property.
 > [!NOTE]
 > Things have already been explained in the class Color won’t be explained here.
 
-constructor(r: `number`, g: `number`, b: `number`, a: `number`)
+constructor`(`r: `number`, g: `number`, b: `number`, a: `number` `)`
 
 The same like in the class RGB expect of a which stands for alpha.
 <br/>

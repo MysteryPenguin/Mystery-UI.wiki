@@ -27,7 +27,9 @@ The parameters are written into the opening button tag like this:
 The params are listed here.
 > [!NOTE]
 > Other react params like `className` are not supported.
+> <br/>
 > Wrap it into a div tag to use this params.
+> <br/>
 > The button will be the same width and 20% of the height of the parent element.
 
 buttonStyle: `ButtonStyleProps`

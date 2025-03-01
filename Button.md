@@ -1,5 +1,5 @@
 > [!WARNING]
-> This class is still in beta and may will be removed in the future.
+> This component is still in beta and may will be removed in the future.
 
 The Button is a UI-Component for a better designed button
 

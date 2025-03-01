@@ -1,9 +1,8 @@
-# Button
 The Button is a UI-Component for a better designed button
 
 ![button](https://github.com/user-attachments/assets/29299b1c-f1f4-4bdd-84e7-a54fe63a32bf)
 
-## Using the Button
+# Using the Button
 First you have to import the Button from Mystery-UI
 
     import { Button } from "mystery-ui;
@@ -17,14 +16,14 @@ Then you can add the button like normal JSX-Element.
 >
 > If you wrote "button" instead of "Button", it would be the normal html button `<button></button>`
 
-## Customizing the Button
+# Customizing the Button
 There are some params that will help you to change some things.
 <br/>
 The parameters are written into the opening button tag like this:
 
 `<Button type="button" onClick={() => {}}></Button>`
 
-### Params
+## Params
 The params are listed here.
 
 buttonStyle: `ButtonStyleProps`
@@ -50,7 +49,7 @@ Equivalent to type in normal button
 onClick: `MouseEventHandler<HTMLButtonElement>`
 Does something when you click on the button
 
-## Example
+# Example
     import './App.css'
     import { Button } from "mystery-ui";
 

@@ -1,0 +1,73 @@
+# Button
+The Button is a UI-Component for a better designed button
+
+![button](https://github.com/user-attachments/assets/29299b1c-f1f4-4bdd-84e7-a54fe63a32bf)
+
+## Using the Button
+First you have to import the Button from Mystery-UI
+
+    import { Button } from "mystery-ui;
+
+Then you can add the button like normal JSX-Element.
+
+    <Button>Enter text</Button>
+
+> [!NOTE]
+> You have to write "Button" because it's the component from Mystery-UI.
+>
+> If you wrote "button" instead of "Button", it would be the normal html button `<button></button>`
+
+## Customizing the Button
+There are some params that will help you to change some things.
+<br/>
+The parameters are written into the opening button tag like this:
+
+`<Button type="button" onClick={() => {}}></Button>`
+
+### Params
+The params are listed here.
+
+buttonStyle: `ButtonStyleProps`
+Describes the style of the button.
+> [!NOTE]
+> Due to an interface, so that it is an object, further props are declared under buttonStyle.
+
+> backgroundColor: `Color` = {`new Color.RGB(24, 215, 54)`}
+> <br/>
+> Determines the color of the button whose default color is green.
+> 
+> color: `string` = `"white"`
+> <br/>
+> Determines the color of the text on the button.
+> 
+> borderRadius: `string` = `"16px"`
+> <br/>
+> Sets the border radius of the button.
+
+type: `"submit" | "reset" | "button"`
+Equivalent to type in normal button
+
+onClick: `MouseEventHandler<HTMLButtonElement>`
+Does something when you click on the button
+
+## Example
+    import './App.css'
+    import { Button } from "mystery-ui";
+
+    function App() {
+      return (
+        <>
+          <Button 
+            type="button" 
+            buttonStyle={{ 
+              backgroundColor: Color.red 
+            }} 
+            onClick={() => console.log("You clicked me")}
+          >
+            Text
+          </Button>
+        </>
+      )
+    }
+
+    export default App

@@ -1,3 +1,6 @@
+> [!WARNING]
+> This class is still in beta and may will be removed in the future.
+
 The Button is a UI-Component for a better designed button
 
 ![button](https://github.com/user-attachments/assets/29299b1c-f1f4-4bdd-84e7-a54fe63a32bf)

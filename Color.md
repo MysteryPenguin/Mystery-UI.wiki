@@ -9,7 +9,7 @@ The abstract class color is a class used for properties that describe a color, b
 
 ## Methods
 
-abstract add`(`value: `number` `)`: `this`
+add`(`value: `number`, a?: `number` `)`: `this`
 <br/>
 This method adds `value` to every color attribute.
 
@@ -24,7 +24,7 @@ Transform the class Color to a CSS color.
     console.log(color); // Output: rgb(32, 32, 32)
 
 ## Subclasses
-### RGB
+### RGB extends Color
 The RGB subclass is a class where you can add RGB values.
 
 #### Methods
@@ -41,7 +41,7 @@ g for green
 
 b for blue
 
-### RGBA
+### RGBA extends Color
 The same class like RGB except of the alpha property.
 
 #### Methods
@@ -51,17 +51,33 @@ The same class like RGB except of the alpha property.
 constructor`(`r: `number`, g: `number`, b: `number`, a: `number` `)`
 
 The same like in the class RGB expect of a which stands for alpha.
-<br/>
-The method `add` has in this class a new parameter called `a` to add any number to the alpha property.
 
 ## Statics
-white = `new Color.RGB(255, 255, 255)`
+WHITE = `new Color.RGB(255, 255, 255)`
 
-black = `new Color.RGB(0, 0, 0)`
+BLACK = `new Color.RGB(0, 0, 0)`
 
-red = `new Color.RGB(255, 0, 0)`
+RED = `new Color.RGB(255, 0, 0)`
 
-green = `new Color.RGB(0, 255, 0)`
+ORANGE = `new Color.RGB(255, 127, 0)`
 
-blue = `new Color.RGB(0, 0, 255)`
+YELLOW = `new Color.RGB(255, 255, 0)`
+
+LIME = `new Color.RGB(127, 255, 0)`
+
+GREEN = `new Color.RGB(0, 255, 0)`
+
+AQUAMARINE = `new Color.RGB(0, 255, 127)`
+
+CYAN = `new Color.RGB(0, 255, 255)`
+
+SKY_BLUE = `new Color.RGB(0, 127, 255)`
+
+BLUE = `new Color.RGB(0, 0, 255)`
+
+PURPLE = `new Color.RGB(127, 0, 255)`
+
+VIOLET = `new Color.RGB(255, 0, 255)`
+
+PINK = `new Color.RGB(255, 0, 127)`
 

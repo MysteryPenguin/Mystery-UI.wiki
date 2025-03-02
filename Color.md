@@ -24,7 +24,7 @@ Transform the class Color to a CSS color.
     console.log(color); // Output: rgb(32, 32, 32)
 
 ## Subclasses
-### RGB extends Color
+### RGB
 The RGB subclass is a class where you can add RGB values.
 
 #### Methods
@@ -41,7 +41,7 @@ g for green
 
 b for blue
 
-### RGBA extends Color
+### RGBA
 The same class like RGB except of the alpha property.
 
 #### Methods

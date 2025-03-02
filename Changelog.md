@@ -1,5 +1,6 @@
 # Version 0.0.4 `beta`
 ## [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+- Changed height from 20% to 100% relative to the parent element
 - Added `@see` as reference to the [Button Component Wiki](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
 - Interface `ButtonProps` for the params of the Button now extends [`React.HTMLAttributes<HTMLButtonElement>`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLButtonElement), so that you can use every property on the [`Button Component`](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
 ## [Color Class](github.com/MysteryPenguin/Mystery-UI/wiki/Color)

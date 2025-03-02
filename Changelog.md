@@ -1,3 +1,13 @@
+# Version 0.0.4 `beta`
+## [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+- Added `@see` as reference to the [Button Component Wiki](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+- Interface `ButtonProps` for the params of the Button now extends [`React.HTMLAttributes<HTMLButtonElement>`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLButtonElement), so that you can use every property on the [`Button Component`](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+## [Color Class](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
+- Added description and `@see` for the whole class, every subclass and every method as reference to the [Color Class Wiki](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
+
+## [Functions](github.com/MysteryPenguin/Mystery-UI/wiki/Functions)
+- Added description and `@see` to function `clone` as reference to the [Function Wiki](github.com/MysteryPenguin/Mystery-UI/wiki/Function#clone)
+
 # Version 0.0.3 `beta`
 ## [Color Class](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
 - Added new static variables for new colors like `CYAN`, `YELLOW` etc

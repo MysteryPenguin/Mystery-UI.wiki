@@ -52,11 +52,8 @@ Describes the style of the button.
 > <br/>
 > Sets the border radius of the button.
 
-type: `"submit" | "reset" | "button"`
-Equivalent to type in normal button
-
-onClick: `MouseEventHandler<HTMLButtonElement>`
-Does something when you click on the button
+All other properties are the default for the [`HTMLAttributes<HTMLButtonElement>`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLButtonElement).
+There you are able to look up all other properties
 
 # Example
     import './App.css'

@@ -56,7 +56,7 @@ All other properties are the default for the [`HTMLAttributes<HTMLButtonElement>
 There you are able to look up all other properties
 
 > [!WARNING]
-> It’s possible that something may broke if you set porperties from react.
+> It’s possible that something may broke if you use porperties from react.
 
 # Example
     import './App.css'

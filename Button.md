@@ -55,6 +55,9 @@ Describes the style of the button.
 All other properties are the default for the [`HTMLAttributes<HTMLButtonElement>`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLButtonElement).
 There you are able to look up all other properties
 
+> [!WARNING]
+> It’s possible that something may broke if you set porperties from react.
+
 # Example
     import './App.css'
     import { Button } from "mystery-ui";

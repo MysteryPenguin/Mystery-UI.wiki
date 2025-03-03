@@ -1,24 +1,29 @@
-# Version 0.1.0-rc2 `pre-release`
-## [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+# Minor Update 0.1.0 `stable`
+- Added component [`Button`](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+- Added class [`Color`](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
+- Added function [`clone`](github.com/MysteryPenguin/Mystery-UI/wiki/Functions#clone)
+
+## Version 0.1.0-rc2 `pre-release`
+### [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
 - Added property `font` to `buttonStyle`
 
-# Version 0.1.0-rc1 `pre-release`
-## [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+## Version 0.1.0-rc1 `pre-release`
+### [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
 - Removed unessecary imports 
 
-# Version 0.0.4 `beta`
-## [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+## Version 0.0.4 `beta`
+### [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
 - Changed `height` from `20%` to `100%` relative to the parent element
 - Added `@see` as reference to the [Button Component Wiki](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
 - Interface `ButtonProps` for the params of the Button now extends [`React.HTMLAttributes<HTMLButtonElement>`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLButtonElement), so that you can use every property on the [`Button Component`](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
-## [Color Class](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
+### [Color Class](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
 - Added description and `@see` for the whole class, every subclass and every method as reference to the [Color Class Wiki](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
 
-## [Functions](github.com/MysteryPenguin/Mystery-UI/wiki/Functions)
+### [Functions](github.com/MysteryPenguin/Mystery-UI/wiki/Functions)
 - Added description and `@see` to function `clone` as reference to the [Function Wiki](github.com/MysteryPenguin/Mystery-UI/wiki/Function#clone)
 
-# Version 0.0.3 `beta`
-## [Color Class](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
+## Version 0.0.3 `beta`
+### [Color Class](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
 - Added new static variables for new colors like `CYAN`, `YELLOW` etc
 - Subclasses `RGB` and `RGBA` and the static colors are now marked as public
 - Method `add` is not abstract anymore
@@ -27,23 +32,23 @@
 - Constructor of `RGB` and `RGBA` is now marked as public
 - Changed statics for colors case from camelCase to SCREAMING_SNAKE_CASE
 
-# Version 0.0.2 `beta`
-## [Functions](github.com/MysteryPenguin/Mystery-UI/wiki/Functions)
+## Version 0.0.2 `beta`
+### [Functions](github.com/MysteryPenguin/Mystery-UI/wiki/Functions)
 - Added function [`clone`](https://github.com/MysteryPenguin/Mystery-UI/wiki/Functions#clone)
 
-## [Color Class](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
+### [Color Class](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
 - Added statics for prefabricated colors.
 - Added abstract methods `add` and `transformToCSS`
 - Added subclasses `RGB` and `RGBA` with constructor
 - Added class [`Color`](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
 
-## [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+### [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
 - Changed type of `buttonStyle.backgroundColor` from `[number, number, number]` to [`Color`](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
 - Changed default value of `buttonStyle.borderRadius` from `10px` to `16px`
 - Removed parent `div` container
 - Removed properties `className`, `id` and `style` from the `div` container
 - Changed font to [`Comic Neue`](https://fonts.google.com/specimen/Comic+Neue)
 
-# Version 0.0.1 `beta`
-## [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+## Version 0.0.1 `beta`
+### [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
 - Added component [`Button`](github.com/MysteryPenguin/Mystery-UI/wiki/Button)

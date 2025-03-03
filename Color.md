@@ -1,6 +1,3 @@
-> [!WARNING]
-> This class is still in beta and may will be removed in the future.
-
 The abstract class color is a class used for properties that describe a color, but which still have to be calculated mathematically.
 
 # Content

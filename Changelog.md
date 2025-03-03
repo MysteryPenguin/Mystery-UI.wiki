@@ -1,3 +1,7 @@
+# Version 0.1.0-rc1 `pre-release`
+## [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+- Removed unessecary imports 
+
 # Version 0.0.4 `beta`
 ## [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
 - Changed `height` from `20%` to `100%` relative to the parent element

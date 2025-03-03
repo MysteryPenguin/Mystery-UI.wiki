@@ -16,7 +16,7 @@ Then you can add the button like normal JSX-Element.
 
 > [!NOTE]
 > You have to write "Button" because it's the component from Mystery-UI.
->
+> <br/>
 > If you wrote "button" instead of "Button", it would be the normal html button `<button></button>`
 
 # Customizing the Button
@@ -40,23 +40,32 @@ Describes the style of the button.
 > [!NOTE]
 > Due to an interface, so that it is an object, further props are declared under buttonStyle.
 
-> backgroundColor: `Color` = {`new Color.RGB(24, 215, 54)`}
+> backgroundColor: `Color` = `new Color.RGB(24, 215, 54)`
 > <br/>
 > Determines the color of the button whose default color is green.
 > 
-> color: `string` = `"white"`
+> color: `string` = `white`
 > <br/>
 > Determines the color of the text on the button.
 > 
-> borderRadius: `string` = `"16px"`
+> borderRadius: `string` = `16px`
 > <br/>
 > Sets the border radius of the button.
+>
+> font: `string` = [`'Comic Neue', cursive`](https://fonts.google.com/specimen/Comic+Neue)
+> <br/>
+> Changes the font of the button
+
+> [!NOTE]
+> If you want to use another font which is not supported by every browser you have to import the font using the `link` tag.
+> <br/>
+> For [Comic Neue](https://fonts.google.com/specimen/Comic+Neue) you have to do that as well.
 
 All other properties are the default for the [`HTMLAttributes<HTMLButtonElement>`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLButtonElement).
 There you are able to look up all other properties
 
 > [!WARNING]
-> It’s possible that something may broke if you use porperties from react.
+> It’s possible that something broke if you use properties from react.
 
 # Example
     import './App.css'
@@ -68,7 +77,7 @@ There you are able to look up all other properties
           <Button 
             type="button" 
             buttonStyle={{ 
-              backgroundColor: Color.red 
+              backgroundColor: Color.RED
             }} 
             onClick={() => console.log("You clicked me")}
           >

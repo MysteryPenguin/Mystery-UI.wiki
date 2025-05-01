@@ -1,3 +1,19 @@
+## Version 0.1.3 `beta`
+
+### Namespace MysteryUI
+- Changed namespace to const
+
+## Version 0.1.2 `beta`
+
+### [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+- Default values now depend on `config`
+
+### Config
+- Changed name of const `defaultConfig` to `config`
+
+### Input Component
+- Default values now depend on `config`
+
 ## Version 0.1.1 `beta`
 
 ### [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)

@@ -1,7 +1,8 @@
 > [!WARNING]
 > This component is still in beta and may be removed in the future.
-
 The component Input is a styled input.
+
+![Input](https://github.com/user-attachments/assets/aaeb2c7a-1283-4c04-9db2-1fa5a678a48a)
 
 # Using the Input
 First you have to import the input from Mystery-UI.

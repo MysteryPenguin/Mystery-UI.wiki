@@ -11,7 +11,7 @@
 ### Config
 - Changed name of const `defaultConfig` to `config`
 
-### Input Component
+### [Input Component](https://github.com/MysteryPenguin/Mystery-UI/wiki/Input)
 - Default values now depend on `config`
 
 ## Version 0.1.1 `beta`
@@ -28,9 +28,9 @@
 ### [Functions](github.com/MysteryPenguin/Mystery-UI/wiki/Functions)
 - Added function [`clone`](https://github.com/MysteryPenguin/Mystery-UI/wiki/Functions#clone) to namespace `MysteryUI`
 
-### Input Component
+### [Input Component](https://github.com/MysteryPenguin/Mystery-UI/wiki/Input)
 - Added to namespace `MysteryUI`
-- Added component `Input`
+- Added component [`Input`](https://github.com/MysteryPenguin/Mystery-UI/wiki/Input)
 
 # Minor Update 0.1.0 `stable`
 - Added component [`Button`](github.com/MysteryPenguin/Mystery-UI/wiki/Button)

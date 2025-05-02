@@ -17,46 +17,44 @@ Then you can add the button like normal JSX-Element.
 > If you wrote "button" instead of "Button", it would be the normal html button `<button></button>`
 
 # Customizing the Button
-There are some params that will help you to change some things.
+There are some properties that will help you to change some things.
 <br/>
-The parameters are written into the opening button tag like this:
+The properties are written into the opening button tag like this:
 
-`<Button type="button" onClick={() => {}}></Button>`
+```
+<Button type="button" onClick={() => {}}></Button>
+```
 
-## Params
-The params are listed here.
-> [!NOTE]
-> Other react params like `className` are not supported.
-> <br/>
-> Wrap it into a div tag to use this params.
-> <br/>
-> The button will be the same width and 20% of the height of the parent element.
+## Properties
+The properties are listed here.
 
 buttonStyle: `ButtonStyleProps`
+<br/>
 Describes the style of the button.
 > [!NOTE]
 > Due to an interface, so that it is an object, further props are declared under buttonStyle.
+---
+backgroundColor: `Color` = `new Color.RGB(24, 215, 54)`
+<br/>
+Determines the color of the button whose default color is green.
 
-> backgroundColor: `Color` = `new Color.RGB(24, 215, 54)`
-> <br/>
-> Determines the color of the button whose default color is green.
-> 
-> color: `string` = `white`
-> <br/>
-> Determines the color of the text on the button.
-> 
-> borderRadius: `string` = `16px`
-> <br/>
-> Sets the border radius of the button.
->
-> font: `string` = [`'Comic Neue', cursive`](https://fonts.google.com/specimen/Comic+Neue)
-> <br/>
-> Changes the font of the button
+color: `string` = `"white"`
+<br/>
+Determines the color of the text on the button.
+
+borderRadius: `string` = `"16px"`
+<br/>
+Sets the border radius of the button.
+
+font: `string` = [`"'Comic Neue', cursive"`](https://fonts.google.com/specimen/Comic+Neue)
+<br/>
+Changes the font of the button
 
 > [!NOTE]
 > If you want to use another font which is not supported by every browser you have to import the font using the `link` tag.
 > <br/>
 > For [Comic Neue](https://fonts.google.com/specimen/Comic+Neue) you have to do that as well.
+---
 
 All other properties are the default for the [`HTMLAttributes<HTMLButtonElement>`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLButtonElement).
 There you are able to look up all other properties

@@ -1,3 +1,22 @@
+## Version 0.1.4 `beta`
+
+### [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)
+- Added `@link`
+
+### [Color Class](github.com/MysteryPenguin/Mystery-UI/wiki/Color)
+- Added `@link`
+
+### Config
+- Removed const `config`
+
+### [Functions](github.com/MysteryPenguin/Mystery-UI/wiki/Functions)
+- Added `@link` to function [`clone`](https://github.com/MysteryPenguin/Mystery-UI/wiki/Functions#clone)
+
+### [Input Component](https://github.com/MysteryPenguin/Mystery-UI/wiki/Input)
+- Removed property `props`
+- Added `element`, `input`, `icon` and `text` from `props` as direct input param
+- Added `@link`
+
 ## Version 0.1.3 `beta`
 
 ### Namespace MysteryUI

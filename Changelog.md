@@ -1,3 +1,9 @@
+## Version 0.2.0-rc3 `pre-release`
+- Removed namespace `MysteryUI` so that you have to write `import * as MysteryUI from "mystery-ui"`
+
+## Version 0.2.0-rc2 `pre-release`
+- Fixed recursive library elements (`Color` was `Color$3`, etc.)
+
 ## Version 0.2.0-rc1 `pre-release`
 - Fixed `@link` links
 

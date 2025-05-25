@@ -1,3 +1,6 @@
+## Version 0.2.0-rc1 `pre-release`
+- Fixed `@link` links
+
 ## Version 0.1.4 `beta`
 
 ### [Button Component](github.com/MysteryPenguin/Mystery-UI/wiki/Button)

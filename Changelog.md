@@ -1,3 +1,7 @@
+# Minor Update 0.2.0 `stable`
+- Added component [`Input`](https://github.com/MysteryPenguin/Mystery-UI/wiki/Input)
+- Better linking of Mystery UI documentation
+
 ## Version 0.2.0-rc3 `pre-release`
 - Removed namespace `MysteryUI` so that you have to write `import * as MysteryUI from "mystery-ui"`
 
